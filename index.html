@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CyberShield | AI Security Center</title>
+
+    <link rel="stylesheet"
+        href="./style.css">
+
+</head>
+
+
+<body>
+
+    <!-- BACKGROUND EFFECT -->
+
+    <div class="background-grid"></div>
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🛡️
+            </div>
+
+            <div>
+                <h2>CyberShield</h2>
+                <span>AI SECURITY CENTER</span>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <button class="nav-item active"
+                onclick="showSection('dashboard')">
+
+                <span>📊</span>
+                Dashboard
+
+            </button>
+
+
+            <button class="nav-item"
+                onclick="showSection('scanner')">
+
+                <span>🔎</span>
+                Threat Scanner
+
+            </button>
+
+
+            <button class="nav-item"
+                onclick="showSection('alerts')">
+
+                <span>🚨</span>
+                Security Alerts
+
+            </button>
+
+
+            <button class="nav-item"
+                onclick="showSection('network')">
+
+                <span>🌐</span>
+                Network Monitor
+
+            </button>
+
+        </nav>
+
+
+        <div class="system-card">
+
+            <div class="online-dot"></div>
+
+            <div>
+
+                <strong>System Protected</strong>
+
+                <small>
+                    All systems operational
+                </small>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <span class="small-label">
+                    SECURITY OPERATIONS
+                </span>
+
+                <h1 id="page-title">
+                    Security Dashboard
+                </h1>
+
+            </div>
+
+
+            <div class="top-status">
+
+                <span class="pulse"></span>
+
+                SYSTEM ONLINE
+
+            </div>
+
+        </header>
+
+
+
+        <!-- DASHBOARD -->
+
+        <section id="dashboard"
+            class="page-section active-section">
+
+
+            <div class="hero">
+
+                <div>
+
+                    <span class="badge">
+                        🔎 RULE-BASED URL ANALYSIS
+                    </span>
+
+                    <h2>
+                        Your digital world,
+                        <span>protected.</span>
+                    </h2>
+
+                    <p>
+                        CyberShield checks URLs for common suspicious
+                        patterns. This is an educational demo, not
+                        a live threat-intelligence service.
+                    </p>
+
+                    <button
+                        class="primary-btn"
+                        onclick="showSection('scanner')">
+
+                        Scan a URL →
+
+                    </button>
+
+                </div>
+
+
+                <div class="shield-animation">
+
+                    <div class="shield">
+                        🛡️
+                    </div>
+
+                    <div class="ring ring1"></div>
+                    <div class="ring ring2"></div>
+                    <div class="ring ring3"></div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- STATISTICS -->
+
+            <p class="demo-notice">DEMO MODE: Dashboard numbers and alerts are sample data. URL checks run locally in your browser using basic rules.</p>
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        🛡️
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Threats Blocked
+                        </span>
+
+                        <strong id="threatsBlocked">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        🔍
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Scans Today
+                        </span>
+
+                        <strong id="scansToday">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        💻
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Safe Devices
+                        </span>
+
+                        <strong id="safeDevices">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon danger">
+                        🚨
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Active Alerts
+                        </span>
+
+                        <strong id="activeAlerts">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SECURITY SCORE -->
+
+            <div class="content-grid">
+
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <span class="small-label">
+                                SECURITY SCORE
+                            </span>
+
+                            <h3>
+                                Overall Protection
+                            </h3>
+
+                        </div>
+
+                        <span class="status-badge">
+                            PROTECTED
+                        </span>
+
+                    </div>
+
+
+                    <div class="score-container">
+
+                        <div class="score-circle">
+
+                            <div>
+
+                                <strong id="securityScore">
+                                    --
+                                </strong>
+
+                                <span>/100</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="score-info">
+
+                            <h3>
+                                Excellent protection
+                            </h3>
+
+                            <p>
+                                Your security posture is
+                                currently strong.
+                            </p>
+
+                            <div class="progress">
+
+                                <div
+                                    id="scoreProgress">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- QUICK SCAN -->
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <span class="small-label">
+                                QUICK ACTION
+                            </span>
+
+                            <h3>
+                                URL Scanner
+                            </h3>
+
+                        </div>
+
+                        <span>🔎</span>
+
+                    </div>
+
+
+                    <p class="panel-text">
+
+                        Check a website for common
+                        phishing and suspicious URL
+                        indicators.
+
+                    </p>
+
+
+                    <div class="quick-input">
+
+                        <input
+                            id="quickUrl"
+                            placeholder="https://example.com">
+
+                        <button
+                            onclick="quickScan()">
+
+                            Scan
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SCANNER -->
+
+        <section id="scanner"
+            class="page-section">
+
+
+            <div class="section-heading">
+
+                <span class="badge">
+                    🔎 THREAT DETECTION
+                </span>
+
+                <h2>
+                    URL Threat Scanner
+                </h2>
+
+                <p>
+                    Enter a website URL and CyberShield
+                    will analyze common phishing indicators.
+                </p>
+
+            </div>
+
+
+            <div class="scanner-box">
+
+                <div class="url-input">
+
+                    <span>🌐</span>
+
+                    <input
+                        id="urlInput"
+                        placeholder="Enter website URL...">
+
+                    <button
+                        onclick="scanURL()">
+
+                        Analyze URL
+
+                    </button>
+
+                </div>
+
+
+                <div id="scanLoading"
+                    class="loading hidden">
+
+                    <div class="spinner"></div>
+
+                    <span>
+                        CyberShield is analyzing the URL...
+                    </span>
+
+                </div>
+
+
+                <div id="scanResult"
+                    class="scan-result hidden">
+
+                    <div class="result-top">
+
+                        <div>
+
+                            <span class="small-label">
+                                SCAN RESULT
+                            </span>
+
+                            <h2 id="resultStatus">
+                                --
+                            </h2>
+
+                            <p id="resultDomain">
+                                --
+                            </p>
+
+                        </div>
+
+
+                        <div
+                            id="riskScore"
+                            class="risk-score">
+
+                            --
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="risk-bar">
+
+                        <div id="riskBar"></div>
+
+                    </div>
+
+
+                    <h3>
+                        Detection Signals
+                    </h3>
+
+                    <div
+                        id="reasons"
+                        class="reasons">
+                    </div>
+
+
+                    <div class="recommendation">
+
+                        <strong>
+                            💡 Recommendation
+                        </strong>
+
+                        <p id="recommendation">
+                            --
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ALERTS -->
+
+        <section id="alerts"
+            class="page-section">
+
+            <div class="section-heading">
+
+                <span class="badge">
+                    🚨 LIVE MONITORING
+                </span>
+
+                <h2>
+                    Security Alerts
+                </h2>
+
+                <p>
+                    Sample security events for demonstration.
+                    These are not live alerts from real devices.
+                </p>
+
+            </div>
+
+
+            <div
+                id="alertsContainer"
+                class="alerts-container">
+
+            </div>
+
+        </section>
+
+
+
+        <!-- NETWORK -->
+
+        <section id="network"
+            class="page-section">
+
+            <div class="section-heading">
+
+                <span class="badge">
+                    🌐 NETWORK SECURITY
+                </span>
+
+                <h2>
+                    Network Monitor
+                </h2>
+
+                <p>
+                    Simulated network activity
+                    monitored by CyberShield.
+                </p>
+
+            </div>
+
+
+            <div class="network-panel">
+
+                <div class="network-status">
+
+                    <div class="big-online">
+                        <span></span>
+                        ONLINE
+                    </div>
+
+                    <p>
+                        Network traffic is being
+                        continuously monitored.
+                    </p>
+
+                </div>
+
+
+                <div class="traffic">
+
+                    <div class="traffic-row">
+
+                        <span>
+                            Incoming Traffic
+                        </span>
+
+                        <strong>
+                            42.8 MB/s
+                        </strong>
+
+                    </div>
+
+
+                    <div class="traffic-row">
+
+                        <span>
+                            Outgoing Traffic
+                        </span>
+
+                        <strong>
+                            18.4 MB/s
+                        </strong>
+
+                    </div>
+
+
+                    <div class="traffic-row">
+
+                        <span>
+                            Connections
+                        </span>
+
+                        <strong>
+                            126
+                        </strong>
+
+                    </div>
+
+
+                    <div class="traffic-row">
+
+                        <span>
+                            Blocked Requests
+                        </span>
+
+                        <strong>
+                            37
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
